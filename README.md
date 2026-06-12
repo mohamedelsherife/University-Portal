@@ -89,7 +89,7 @@ The emerald theme symbolizes:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/University-Portal.git
+git clone https://github.com/mohamedelsherife/University-Portal.git
 ```
 
 ### Navigate to project directory
